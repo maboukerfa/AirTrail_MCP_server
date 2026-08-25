@@ -1,12 +1,13 @@
 [project]
 name = "airtrail-mcp"
 version = "0.1.0"
-description = "Add your description here"
+description = "Streamable HTTP MCP server for AirTrail"
 readme = "README.md"
 requires-python = ">=3.12"
 dependencies = [
-    "mcp[cli]>=1.16.0",
-    "requests>=2.32.5",
+    "mcp[cli]==1.16.0",
+    "pydantic-settings>=2.0,<3.0",
+    "requests==2.32.5",
 ]
 
 [dependency-groups]
